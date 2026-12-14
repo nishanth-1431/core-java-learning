@@ -165,8 +165,12 @@ while(running){
             }
                 break;
         case 4:
+            System.out.print(" do you want to exit (Y/N) :");
+            String exitStatus = sc.next().toUpperCase();
+            if(exitStatus.equals("Y")){
             System.out.println(" thanks you for visiting !");
             running = false;
+            }
             break;
         default:
             System.out.println(" Invalid Choice !");
